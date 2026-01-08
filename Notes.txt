@@ -1,0 +1,56 @@
+- One thing I've learned is that resetting my computer can help fix my environment 
+  so I can properly execute the code. Sometimes the code isn't the problem. Only works if the 
+  issue is State, not Syntax
+
+- Virtual environments are important to organize before beginning work. This is because all
+  the hickups behind the scenes are here and it makes correcting the code much harder when you
+  don't see what the internal problem is.
+
+- div defines the navigation iteams in the navbar. This goes on with in the <body> <nav> section
+  in a HTML file
+  - The <a> block is defining a link to be used within the nav bar
+
+- After making the template, you must define html documents that can use your newly created 
+  template
+
+- One thing I've noticed is while writing the body portion of my html file, i dictate how
+  the website appears by putting certain tag blocks before others (i.e. nav before section)
+
+- I need help understanding if statement blocks in HTML files
+
+- understand the difference between {% %} and {{ }}
+
+- You need the name to understand what the attribute is called. It's like making a variable
+
+- understand what SQL Alchemy is doing and how to initiate it into your website
+  app.config['SQLALCHEMY_DATABASE_URI'] = f'sqlite:///{DB_NAME}'
+  - I should be able to explain what is happening on this line 
+  - I understand a bit more of how the data base works, epecially how you use columns, organize classes
+    and align variables that are set for each class.
+
+- Database is created in the models.py file
+
+- object in a database have a "primary key" which allows you to identify them
+
+- Database "id" is automatically set for you. This keeps thing original
+
+- I understand what the redirect function does, and used it multiple time like redirecting from the sign in page
+  to the home page or the login in page to home page. Also, the flash function is simple as well and helps the 
+  user understand if they did something correct or incorrect. This also helped me navigate if things are going 
+  how they are suppose to or where I have messed up in my code
+  - Along the lines of mishaps in the code, this project allowed me to understand error messages more, so I can
+    identify where in my code I have done something wrong. 
+
+- Along with the log in process and keeping users information, I see the use for things like loginManager and 
+  current_user, as well as generate password hash for encripting passwords and other subtle checks for cybersecurity
+  purposes.
+
+https://www.youtube.com/watch?v=dam0GPOAvVI
+
+The link above is the reference video that I used to make this a learning experience over my 2025-2026 Christmas break.
+You can find the code under their video which will redirect you to a Github account. You will notice there are many things
+I did a bit different in the base.html file because I didn't want to use bootstrap and copy all of his code. This is why 
+there is a ccs file, as well as an extra javascript file. Also, I believe not completely copying the video guide helped with
+my critical thinking, as well as my tripOrganizer project. I understand an AI can generate this code in single minutes but my
+true goal is to understand structure and allow myself to think more critically about certain problems without the assistance
+of Artificial Intelligence all the time. 
